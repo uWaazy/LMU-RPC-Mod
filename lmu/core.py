@@ -297,6 +297,11 @@ CAR_FOLDER_MAP = {
             "gmr001_hypercar": ("car_genesis_gmr001", "Genesis GMR-001 Hypercar"),
             "gmr_001": ("car_genesis_gmr001", "Genesis GMR-001 Hypercar"),
             "gmr-001": ("car_genesis_gmr001", "Genesis GMR-001 Hypercar"),
+            "camaro_zl1": ("car_nascar_zl1", "Chevrolet Camaro ZL1"),
+            "nascar_zl1": ("car_nascar_zl1", "Chevrolet Camaro ZL1"),
+            "chevrolet_camaro": ("car_nascar_zl1", "Chevrolet Camaro ZL1"),
+            "garage56": ("car_nascar_zl1", "Chevrolet Camaro ZL1"),
+            "garage_56": ("car_nascar_zl1", "Chevrolet Camaro ZL1"),
 
         }
 
@@ -346,6 +351,9 @@ CAR_NAME_MAP = {
         'car_ferrari_488_gte': ['Ferrari 488 GTE', ['ferrari 488 gte', 'kessell racing', 'jmw motorsport', 'richard mille', 'walkenhorst motorsport', 'af corse']],
         'car_porsche_911_rsr': ['Porsche 911 RSR-19', ['porsche 911 rsr-19', 'rsr-19']],
         'car_aston_martin_vantage_gte': ['Aston Martin Vantage GTE', ['vantage gte', 'vantage amr gte', 'ort by tf', 'gmb motorsport', 'dstation racing', 'tf sport', 'the feart of racing',]],
+
+        # --- GARAGE 56 / SPECIAL ---
+        'car_nascar_zl1': ['Chevrolet Camaro ZL1', ['camaro zl1', 'camaro', 'nascar', 'garage 56', 'garage56', 'hendrick motorsports', 'zl1']],
     }
 
 def _get_car_asset_and_name(vehicle_name, veh_filename=None, vehicle_class=""):
@@ -417,6 +425,8 @@ def get_track_asset_key(name):
     if 'laguna' in clean: return 'laguna_seca'
     if 'atlanta' in clean: return 'roadatlanta'
     if 'long beach' in clean: return 'longbeach'
+    if 'watkins' in clean: return 'watkins_glen'
+    if 'indianapolis' in clean or 'indy' in clean: return 'indianapolis_road'
     return None
 
 # (nome exibido, chave do asset no Discord). get_track_asset_key() resolve o NOME DO JOGO para estas chaves;
@@ -440,6 +450,8 @@ TRACKS = [
     ("Laguna Seca", "laguna_seca"),
     ("Road Atlanta", "roadatlanta"),
     ("Long Beach", "longbeach"),
+    ("Watkins Glen", "watkins_glen"),
+    ("Indianapolis", "indianapolis_road"),
 ]
 
 SESSIONS = ('test_day', 'practice', 'qualify', 'warmup', 'race')

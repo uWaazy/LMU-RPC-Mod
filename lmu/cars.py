@@ -25,6 +25,9 @@ MODEL_TABLE = {
     "ford mustang lmgt3": ("car_ford_mustang_gt3", "Ford Mustang LMGT3", {}),
     "adess ad25 lmp3": ("car_adess_03", "ADESS AD25 LMP3", {}),
     "lexus rcf lmgt3": ("car_lexus_rcf_gt3", "Lexus RC F LMGT3", {}),
+    "chevrolet camaro zl1": ("car_nascar_zl1", "Chevrolet Camaro ZL1", {}),
+    "nascar camaro zl1": ("car_nascar_zl1", "Chevrolet Camaro ZL1", {}),
+    "camaro zl1": ("car_nascar_zl1", "Chevrolet Camaro ZL1", {}),
     "oreca 07": (
         "car_oreca_07_2026",
         "Oreca 07 Gibson",
@@ -65,6 +68,10 @@ KEYWORD_FALLBACK = [
     (("ligier",), "car_ligier_js_p325", "Ligier JS P325"),
     (("duqueine",), "car_duqueine_d09", "Duqueine D09 LMP3"),
     (("adess",), "car_adess_03", "ADESS AD25 LMP3"),
+    (("camaro",), "car_nascar_zl1", "Chevrolet Camaro ZL1"),
+    (("zl1",), "car_nascar_zl1", "Chevrolet Camaro ZL1"),
+    (("nascar",), "car_nascar_zl1", "Chevrolet Camaro ZL1"),
+    (("garage", "56"), "car_nascar_zl1", "Chevrolet Camaro ZL1"),
     (("oreca",), "car_oreca_07_2026", "Oreca 07 Gibson"),
 ]
 
